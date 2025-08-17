@@ -1,0 +1,67 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"stateMutability": "payable",
+				"type": "fallback"
+			},
+			{
+				"inputs": [],
+				"name": "result",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"let/FallbackEx.sol": "fallbackExa"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"let/FallbackEx.sol": {
+			"keccak256": "0x74ba5af5da6ec9bf5b5a5b87b0e914b8035ceb686f1d33aebddbf52e54e22e9a",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://d6d38824f0aa8830cb12ea0353bec2f24389b4f10c8c36f747ea28f2fa2bbb05",
+				"dweb:/ipfs/QmbQ8WkqAJt1BcnfABZvRxgwQsVjk1UcztZEAyW5zFxFHv"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.13+commit.abaa5c0e"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"let/Fundms.sol": "Fundms"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"let/Fundms.sol": {
+			"keccak256": "0x822e302febd657ed35a73d9dcfe370f0df48e5be84e1932f7120d2f55c06fbc0",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://bde9eef193695de8c8b0c62ad97c127d9ed7d4a21bdb9cbb9f1d54f4bf653594",
+				"dweb:/ipfs/QmfKnnFH7iMZgeeG25yTmWW2B31UKo1PsjgMxxEiL7gJiC"
+			]
+		}
+	},
+	"version": 1
+}

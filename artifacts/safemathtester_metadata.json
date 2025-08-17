@@ -1,0 +1,66 @@
+{
+	"compiler": {
+		"version": "0.8.0+commit.c7dfd78e"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "add",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "bigNumber",
+				"outputs": [
+					{
+						"internalType": "uint8",
+						"name": "",
+						"type": "uint8"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"let/safemathtester.sol": "safemathtester"
+		},
+		"evmVersion": "istanbul",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"let/safemathtester.sol": {
+			"keccak256": "0x50121428c97cdb8957858a393c3837957cced4094c3131113d7172c0b120a2b5",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://13988fadcee903b0dd666c7e5a0433e9edc0457e65d8e129490c0b0d32a756ec",
+				"dweb:/ipfs/QmNPZwKyzfiWC6L1AnrTqbCBMmXEEHeKqBVmKzck3BNYYe"
+			]
+		}
+	},
+	"version": 1
+}
